@@ -2,7 +2,7 @@ name: Docker Build Smoke Test
 
 # Separate from ci.yml on purpose: the llama.cpp compile in docker/Dockerfile
 # is slow, so this only runs on manual dispatch or when docker/** actually
-# changes — not on every push/PR (see AUDIT_2026-07-01.md M14).
+# changes — not on every push/PR (see docs/archive/AUDIT_2026-07-01.md M14).
 on:
   workflow_dispatch:
   push:

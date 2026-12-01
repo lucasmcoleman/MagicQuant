@@ -76,7 +76,7 @@ group is free to crush.
 **Cost accounting (v1, defaults):** 1 baseline + 7–10 probes + 3 rounds × 4
 candidates (+3 incumbents forced in round 1) ≈ **20–23 full llama-perplexity
 passes** plus as many full GGUF builds. On a 27B on this box that is a
-multi-day run; the audit trail (AUDIT_2026-07-01.md) shows exactly this
+multi-day run; the audit trail (docs/archive/AUDIT_2026-07-01.md) shows exactly this
 pain motivating chunk-capping.
 
 ---

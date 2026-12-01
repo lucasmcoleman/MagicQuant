@@ -5,7 +5,7 @@
 > `parameter_counts=self._param_counts` at lines ~590 and ~1516. M3 (worker
 > exception could leave a partial GGUF on disk) is fixed: `writer.py` builds to
 > `output_path + ".partial"` and calls `os.replace()` only after the worker
-> thread joins successfully. See `AUDIT_2026-07-01.md` for the current state.
+> thread joins successfully. See `../archive/AUDIT_2026-07-01.md` for the current state.
 > Kept for historical reference only.
 
 # Trusted Fix-Plan — MagicQuant

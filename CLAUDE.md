@@ -258,8 +258,8 @@ each logs what it is bypassing).
   PR of mechanical arch_map/pattern candidates (`tools/draft_upstream_sync.py`)
   with a manual checklist for everything below high confidence. Merging that
   PR is deliberately human.
-- Historical audit docs live in `docs/history/`; `AUDIT_2026-07-01.md` at the
-  repo root is the live findings tracker. `docs/cleanup-2026-08-plan.md` is the
+- Historical audit docs live in `docs/history/`; `docs/archive/AUDIT_2026-07-01.md` is the
+  live findings tracker. `docs/cleanup-2026-08-plan.md` is the
   audit trail for the 2026-08 cleanup pass.
 
 ## HF Tensor Name Mapping
