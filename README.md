@@ -109,7 +109,18 @@ cd MagicQuant
 pip install -e .
 ```
 
-Requires Python 3.10+ and NumPy. Optional: [llama.cpp](https://github.com/ggerganov/llama.cpp) for real perplexity measurement during probing.
+Requires Python 3.10+. `pip install -e .` installs the core dependencies,
+including **`llama-cpp-python` (>=0.3.0), which is required, not optional**:
+its wheel bundles `libggml-base.so` / `libggml-cpu.so`, which MagicQuant loads
+through ctypes to produce byte-identical ggml quantized tensors. If a system
+llama.cpp build is found it is preferred (search order: `MAGICQUANT_LIBGGML_DIR`,
+common system paths, `$LLAMACPP_PATH/build/bin`, then the `llama-cpp-python`
+bundle). `llama-cpp-python` may compile from source on first install, so a C/C++
+toolchain and CMake can be needed on platforms without a prebuilt wheel.
+
+Optional: a separate [llama.cpp](https://github.com/ggerganov/llama.cpp) build
+(`llama-perplexity`, `llama-imatrix`) for real perplexity measurement during
+probing; without it MagicQuant falls back to heuristics.
 
 For **Quantization-Aware Training** (`magicquant qat`) install the optional
 `[qat]` extra, which pulls the heavy training stack (the core install stays
