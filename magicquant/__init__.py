@@ -11,7 +11,7 @@ try:
     __version__ = _pkg_version("magicquant")
 except Exception:
     # Editable/uninstalled fallback — keep in sync with pyproject.toml.
-    __version__ = "0.3.0"
+    __version__ = "0.4.0"
 
 from magicquant.quant.schemes import (
     BF16, Q8_0, Q6_K, Q5_K, IQ4_NL, MXFP4_MOE, Q4_K_M, Q3_K, Q2_K,
