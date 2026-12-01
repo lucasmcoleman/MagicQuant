@@ -227,9 +227,8 @@ TYPE_SIZE.update({name: info["size"] for name, info in FORK_TYPES.items()})
 # the OLD "float d; float s; qs[32]" struct layout. Every real libggml
 # cross-probed reports 36 bytes/block instead (the CURRENT
 # "ggml_fp16_t d; ggml_fp16_t s; qs[32]" struct: 2+2+32 = 36), confirmed
-# 2026-07-28 against FOUR independent builds: /server/ai/llama.cpp,
-# /home/lucas/llama.cpp-build, /home/lucas/llama.cpp, and the ROCmFPX fork
-# (/home/lucas/ROCmFPX/build-strix-rocmfp4). All four agree on 36; gguf-py
+# 2026-07-28 against FOUR independent builds: three stock llama.cpp
+# checkouts/builds and the ROCmFPX fork. All four agree on 36; gguf-py
 # is the outlier. Q8_1 is an ephemeral CPU dot-product intermediate type --
 # never written into an on-disk GGUF and not dispatched to by any
 # MagicQuant scheme -- so this correction has no on-disk-format

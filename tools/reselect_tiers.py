@@ -40,7 +40,7 @@ trusted. ``--max-residual`` controls how much slop is tolerated.
 Usage::
 
     tools/reselect_tiers.py path/to/search_results.json [more.json ...]
-    tools/reselect_tiers.py --root /server/programming/Foundry/output
+    tools/reselect_tiers.py --root /path/to/output
     tools/reselect_tiers.py --root output --json report.json
 """
 

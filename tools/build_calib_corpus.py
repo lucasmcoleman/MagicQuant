@@ -39,6 +39,7 @@ itself derived from fineweb/fineweb-2, OpenMathInstruct-2, Open-Critic-GPT,
 opc-sft-stage2, Magicoder-Evol-Instruct, McEval-Instruct, BitAgent/tool_calling
 and Efficient_ToolCalling.
 """
+import os
 import sys
 from pathlib import Path
 
@@ -50,7 +51,9 @@ MIX = [                          # (parquet stem, share of TARGET_BYTES)
     ("tools_micro",        0.15),
 ]
 OUT = Path(__file__).resolve().parent.parent / "magicquant" / "data" / "calib_corpus.txt"
-EVAL_CORPUS = Path("/server/ai/wikitext/wikitext-2-raw/wiki.test.raw")
+# Perplexity eval corpus used for the disjointness check; set
+# MAGICQUANT_EVAL_CORPUS to its path (check is skipped if the file is absent).
+EVAL_CORPUS = Path(os.environ.get("MAGICQUANT_EVAL_CORPUS", "wikitext-2-raw/wiki.test.raw"))
 
 
 def _load(stem: str) -> str:

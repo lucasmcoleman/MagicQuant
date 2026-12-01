@@ -1,7 +1,6 @@
 """Stream weights and streamed-bytes accounting for the v2 allocator.
 
-Spec: /server/ai/docs/specs/magicquant-bandwidth.md (sections 2.2-2.3);
-design record: docs/redesign.md section 11.
+Design record: docs/redesign.md section 11 (spec sections 2.2-2.3).
 
 A tensor's *stream weight* w_t in [0, 1] is the fraction of its stored bytes
 a single decode token reads: 1.0 for the trunk (read in full every token),
@@ -270,7 +269,7 @@ class BandwidthSolution:
     """The chosen lambda, the resulting Allocation, and enough context to
     report why: bpw/streamed-bytes at both lambda=0 and the chosen lambda,
     the bisection's non-monotonicity count, and the stream-weight provenance
-    used to compute it. Spec: /server/ai/docs/specs/magicquant-bandwidth.md §2.3."""
+    used to compute it. See docs/redesign.md section 11 (spec §2.3)."""
 
     mode: str                                   # "off" | "weight" | "budget"
     lam: float

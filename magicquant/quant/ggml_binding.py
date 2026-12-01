@@ -191,7 +191,7 @@ def _expected_size(ggml_type: str, n_elements: int) -> int:
 # int64_t k)`, where k is the ELEMENT count (not block count) — blocks are
 # contiguous so a single call handles a whole block-aligned tensor. Symbol
 # names verified present via `nm -D` on
-# /home/lucas/ROCmFPX/build-strix-rocmfp4/bin/libggml-base.so; stock builds
+# a ROCmFPX build's bin/libggml-base.so; stock builds
 # have the non-ROCmFPX entries.
 _DEQUANT_SYMBOLS = {
     "Q8_0": "dequantize_row_q8_0", "Q6_K": "dequantize_row_q6_K",

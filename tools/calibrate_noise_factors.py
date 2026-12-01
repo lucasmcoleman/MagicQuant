@@ -43,7 +43,7 @@ DEFAULT_MODEL = os.environ.get(
 )
 DEFAULT_CORPUS = os.environ.get(
     "MAGICQUANT_CALIBRATION_CORPUS",
-    "/home/lucas/llama.cpp/wikitext-2-raw/wiki.test.raw",
+    "wikitext-2-raw/wiki.test.raw",
 )
 
 
